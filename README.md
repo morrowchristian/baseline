@@ -8,6 +8,10 @@ actual spend) and **crew scheduling** (who is on which job, which day).
 > **Sample data:** the seeded jobs, clients, and crew members are fictional
 > examples for demonstration, not real client work.
 
+> **Try the demo:** the sign-in page has a **Try the demo — no account needed**
+> button that signs you in as a shared demo Owner with the sample data. Demo
+> visitors share the same sample data, so edits are visible to everyone.
+
 > **Legacy code removed 2026-11-25:** the old Angular 19 (`frontend/`) +
 > Node/Express (`backend/`) app from January 2025 was removed from this repo.
 > The Next.js app in this directory is the rebuild and supersedes it. The old
